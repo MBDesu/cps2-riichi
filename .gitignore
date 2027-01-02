@@ -1,0 +1,9 @@
+build/
+build-tests/
+debug/
+tests/
+*.py
+__pycache__/
+.DS_Store
+assets/voices/
+assets/sfx_pack/
